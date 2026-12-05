@@ -1,0 +1,27 @@
+<svg width="580" height="215" viewBox="0 0 580 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tg0" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#E5C07B"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .pG { animation: pG 3.4s ease-in-out 0.00s infinite; }
+      @keyframes pG { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="577" height="212" rx="14" fill="#F9FAFD" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 1.5 15.5 Q 1.5 1.5 15.5 1.5 L 564.5 1.5 Q 578.5 1.5 578.5 15.5 L 578.5 42 L 1.5 42 Z" fill="#0F1624"/>
+  <rect class="pG" x="1.5" y="40" width="577" height="2.2" fill="url(#tg0)"/>
+  <text x="24" y="26" fill="#E2E8F0" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">✦ GRIMOIRE // 01</text>
+  <rect x="386" y="10" width="174" height="22" rx="4" fill="#E5C07B" fill-opacity="0.16" stroke="#E5C07B" stroke-opacity="0.7"/>
+  <text x="473" y="25" text-anchor="middle" fill="#E5C07B" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">LOCAL LLM · RUNTIME</text>
+  <text x="24" y="80" fill="#0F172A" font-size="22" font-weight="800" class="sans">NeuroStar Engine</text>
+  <text x="24" y="110" fill="#334155" font-size="13.5" class="sans">Modular local AI runtime combining open-weight llama.cpp</text>
+  <text x="24" y="131" fill="#334155" font-size="13.5" class="sans">serving with cloud LLMs &amp; Arch Linux shell workflows.</text>
+  <line x1="24" y1="150" x2="556" y2="150" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="24.0" y="166" width="65.6" height="26" rx="6" fill="#0F172A"/><text x="56.8" y="183" text-anchor="middle" fill="#89B4FA" font-size="11" font-weight="600" class="mono">Python</text><rect x="97.6" y="166" width="88.4" height="26" rx="6" fill="#0F172A"/><text x="141.8" y="183" text-anchor="middle" fill="#89B4FA" font-size="11" font-weight="600" class="mono">llama.cpp</text><rect x="194.0" y="166" width="96.0" height="26" rx="6" fill="#0F172A"/><text x="242.0" y="183" text-anchor="middle" fill="#89B4FA" font-size="11" font-weight="600" class="mono">Arch Linux</text><rect x="298.0" y="166" width="54.0" height="26" rx="6" fill="#0F172A"/><text x="325.0" y="183" text-anchor="middle" fill="#89B4FA" font-size="11" font-weight="600" class="mono">Bash</text>
+  <text x="556" y="183" text-anchor="end" fill="#64748B" font-size="11" font-weight="600" class="mono">↗ Starlightmii</text>
+</svg>

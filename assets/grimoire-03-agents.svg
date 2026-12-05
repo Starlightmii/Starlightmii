@@ -1,0 +1,27 @@
+<svg width="580" height="215" viewBox="0 0 580 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tg2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#A6E3A1"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .pG { animation: pG 3.4s ease-in-out 0.70s infinite; }
+      @keyframes pG { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="577" height="212" rx="14" fill="#F9FAFD" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 1.5 15.5 Q 1.5 1.5 15.5 1.5 L 564.5 1.5 Q 578.5 1.5 578.5 15.5 L 578.5 42 L 1.5 42 Z" fill="#0F1624"/>
+  <rect class="pG" x="1.5" y="40" width="577" height="2.2" fill="url(#tg2)"/>
+  <text x="24" y="26" fill="#E2E8F0" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">✦ GRIMOIRE // 03</text>
+  <rect x="386" y="10" width="174" height="22" rx="4" fill="#A6E3A1" fill-opacity="0.16" stroke="#A6E3A1" stroke-opacity="0.7"/>
+  <text x="473" y="25" text-anchor="middle" fill="#A6E3A1" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">AI AGENTS · OSS</text>
+  <text x="24" y="80" fill="#0F172A" font-size="22" font-weight="800" class="sans">ASI-LOOP &amp; Autonomous Agents</text>
+  <text x="24" y="110" fill="#334155" font-size="13.5" class="sans">Recursive coding-agent extension with sandboxed execution,</text>
+  <text x="24" y="131" fill="#334155" font-size="13.5" class="sans">guardrails, &amp; autonomous Android ADB / tool pipelines.</text>
+  <line x1="24" y1="150" x2="556" y2="150" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="24.0" y="166" width="96.0" height="26" rx="6" fill="#0F172A"/><text x="72.0" y="183" text-anchor="middle" fill="#89B4FA" font-size="11" font-weight="600" class="mono">TypeScript</text><rect x="128.0" y="166" width="65.6" height="26" rx="6" fill="#0F172A"/><text x="160.8" y="183" text-anchor="middle" fill="#89B4FA" font-size="11" font-weight="600" class="mono">Python</text><rect x="201.6" y="166" width="54.0" height="26" rx="6" fill="#0F172A"/><text x="228.6" y="183" text-anchor="middle" fill="#89B4FA" font-size="11" font-weight="600" class="mono">ADB</text><rect x="263.6" y="166" width="65.6" height="26" rx="6" fill="#0F172A"/><text x="296.4" y="183" text-anchor="middle" fill="#89B4FA" font-size="11" font-weight="600" class="mono">Agents</text>
+  <text x="556" y="183" text-anchor="end" fill="#64748B" font-size="11" font-weight="600" class="mono">↗ Starlightmii/asi-loop</text>
+</svg>
